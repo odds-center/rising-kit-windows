@@ -26,7 +26,7 @@ func defaultConfig() Config {
 	return Config{
 		MonitorIndex: -1,
 		Targets: []Target{
-			{Name: "맥북으로 (HDMI 1)", Input: 17, Hotkey: "Ctrl+Alt+Shift+M"},
+			{Name: "맥북으로 (HDMI 1)", Input: 17, Hotkey: "Shift+Alt+PageUp"},
 			{Name: "윈도우로 (DisplayPort 1)", Input: 15, Hotkey: ""},
 		},
 	}
